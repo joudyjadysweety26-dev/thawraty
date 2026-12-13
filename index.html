@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="THAWARTY - منصة المشاركة المجتمعية والتطوع والتغيير الإيجابي">
+<meta name="description" content="THAWARTY - International Civic Participation, Volunteering and Positive Change">
 <meta name="theme-color" content="#122742">
 <title>THAWARTY | ثورتي</title>
 
@@ -16,105 +16,126 @@
  --light:#f3f6fa;
  --white:#fff;
 }
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
-body {
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
  margin:0;
  font-family:Tahoma,Arial,sans-serif;
  background:var(--light);
  color:#26364a;
  line-height:1.8;
 }
-header {
+header{
  background:var(--navy);
  color:white;
- padding:15px 6%;
+ padding:15px 5%;
  display:flex;
  justify-content:space-between;
  align-items:center;
  flex-wrap:wrap;
  gap:12px;
 }
-.logo {font-size:27px;font-weight:bold;color:white}
-.logo span {color:var(--gold)}
-nav {display:flex;gap:17px;flex-wrap:wrap}
-nav a {color:white;text-decoration:none;font-size:14px}
-nav a:hover {color:var(--gold)}
-.lang {
+.logo{font-size:25px;font-weight:bold;color:white}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.lang{
  background:var(--teal);
- border:0;color:white;padding:9px 17px;
- border-radius:20px;cursor:pointer;
+ border:0;color:white;
+ padding:9px 17px;
+ border-radius:20px;
+ cursor:pointer;
 }
-.hero {
+.hero{
  background:linear-gradient(135deg,#122742,#164c66);
  color:white;text-align:center;
- padding:85px 20px;
+ padding:75px 20px;
 }
-.hero h1 {font-size:48px;margin:0;color:white}
-.hero h1 span {color:var(--gold)}
-.hero h2 {font-size:25px;font-weight:normal}
-.hero p {max-width:750px;margin:20px auto;font-size:18px}
-.btn {
+.hero h1{font-size:46px;margin:0;color:white}
+.hero h1 span{color:var(--gold)}
+.hero h2{font-size:24px;font-weight:normal}
+.hero p{max-width:780px;margin:20px auto;font-size:18px}
+.btn{
  display:inline-block;
  background:var(--teal);
- color:white;text-decoration:none;
- padding:12px 27px;border-radius:7px;
- margin:8px;font-weight:bold;
+ color:white;
+ text-decoration:none;
+ padding:12px 25px;
+ border-radius:7px;
+ margin:7px;
+ font-weight:bold;
 }
-.btn.gold {background:var(--gold);color:#122742}
-.btn.whatsapp {background:#168b55;color:white}
-.btn:hover {opacity:.85}
-section {padding:55px 7%;text-align:center}
-section h2 {color:var(--navy);font-size:30px}
-.subtitle {max-width:800px;margin:0 auto 30px}
-.cards {
+.btn.gold{background:var(--gold);color:#122742}
+.btn.whatsapp{background:#168b55;color:white}
+.btn.xbtn{background:#111;color:white}
+.btn:hover{opacity:.85}
+section{padding:55px 7%;text-align:center}
+section h2{color:var(--navy);font-size:29px}
+.subtitle{max-width:800px;margin:0 auto 30px}
+.cards{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
  gap:20px;margin-top:30px;
 }
-.card {
- background:white;padding:25px;
+.card{
+ background:white;
+ padding:25px;
  border-radius:12px;
  box-shadow:0 4px 18px #12274212;
  text-align:center;
 }
-.card h3 {color:var(--teal)}
-.card .symbol {font-size:35px}
-.dark {background:var(--navy);color:white}
-.dark h2 {color:var(--gold)}
-.dark .card {color:#26364a}
-.volunteer {background:#e5f4f3}
-.contact {background:white}
-.contact-info {
+.card h3{color:var(--teal)}
+.card .symbol{font-size:35px}
+.dark{background:var(--navy);color:white}
+.dark h2{color:var(--gold)}
+.dark .card{color:#26364a}
+.volunteer{background:#e5f4f3}
+.contact{background:white}
+.episodes{background:#eef2f7}
+.episode-card{
+ border-top:5px solid var(--gold);
+}
+.episode-number{
+ color:var(--gold);
+ font-size:14px;
+ font-weight:bold;
+}
+.contact-info{
  direction:ltr;
  unicode-bidi:embed;
  font-size:17px;
  overflow-wrap:anywhere;
 }
-footer {
+.links{
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ flex-wrap:wrap;
+ margin:20px 0;
+}
+.links a{
+ color:white;
+ text-decoration:none;
+ background:#ffffff18;
+ padding:9px 15px;
+ border-radius:6px;
+}
+footer{
  background:#0b1a2b;
  color:white;
  text-align:center;
  padding:30px 15px;
 }
-footer a {color:var(--gold)}
-.links {
- display:flex;justify-content:center;
- gap:12px;flex-wrap:wrap;margin:20px 0;
-}
-.links a {
- color:white;text-decoration:none;
- background:#ffffff18;
- padding:9px 15px;border-radius:6px;
-}
-.small {font-size:13px;opacity:.8}
-[hidden] {display:none!important}
-@media(max-width:600px) {
- .hero h1 {font-size:34px}
- .hero h2 {font-size:20px}
- header {justify-content:center}
- nav {justify-content:center}
- section {padding:40px 5%}
+footer a{color:var(--gold);text-decoration:none}
+.small{font-size:13px;opacity:.8}
+[hidden]{display:none!important}
+@media(max-width:600px){
+ .hero h1{font-size:34px}
+ .hero h2{font-size:20px}
+ header{justify-content:center}
+ nav{justify-content:center}
+ section{padding:40px 5%}
 }
 </style>
 </head>
@@ -123,13 +144,16 @@ footer a {color:var(--gold)}
 
 <header>
  <div class="logo">THAWARTY <span>ثورتي</span></div>
+
  <nav>
   <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
   <a href="#about" data-ar="عن ثورتي" data-en="About">عن ثورتي</a>
   <a href="#projects" data-ar="المشروعات" data-en="Projects">المشروعات</a>
+  <a href="#episodes" data-ar="الحلقات" data-en="Episodes">الحلقات</a>
   <a href="#volunteer" data-ar="التطوع" data-en="Volunteer">التطوع</a>
   <a href="#contact" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a>
  </nav>
+
  <button class="lang" onclick="toggleLanguage()">English</button>
 </header>
 
@@ -137,25 +161,36 @@ footer a {color:var(--gold)}
 
 <div class="hero" id="home">
  <h1>THAWARTY <span>ثورتي</span></h1>
+
  <h2 data-ar="منصة المشاركة المجتمعية والتغيير الإيجابي"
  data-en="A Platform for Civic Participation and Positive Change">
 منصة المشاركة المجتمعية والتغيير الإيجابي
  </h2>
+
  <p data-ar="مساحة مفتوحة للأفكار والمبادرات والعمل التطوعي، لبناء مجتمع يشارك أفراده في صناعة المستقبل."
  data-en="An open space for ideas, initiatives and volunteering, empowering people to participate in building the future.">
 مساحة مفتوحة للأفكار والمبادرات والعمل التطوعي، لبناء مجتمع يشارك أفراده في صناعة المستقبل.
  </p>
- <a class="btn gold" href="#about" data-ar="اكتشف ثورتي" data-en="Discover THAWARTY">اكتشف ثورتي</a>
- <a class="btn" href="#volunteer" data-ar="انضم كمتطوع" data-en="Join as Volunteer">انضم كمتطوع</a>
+
+ <a class="btn gold" href="#about"
+ data-ar="اكتشف ثورتي" data-en="Discover THAWARTY">اكتشف ثورتي</a>
+
+ <a class="btn" href="#volunteer"
+ data-ar="انضم كمتطوع" data-en="Join as Volunteer">انضم كمتطوع</a>
+
+ <a class="btn xbtn" href="https://x.com/THAWARTY"
+ target="_blank" rel="noopener">Follow us on X</a>
 </div>
 
 <section id="about">
  <h2 data-ar="ما هي ثورتي؟" data-en="What is THAWARTY?">ما هي ثورتي؟</h2>
+
  <p class="subtitle"
  data-ar="ثورتي مبادرة تهدف إلى تطوير المشاركة المجتمعية، وإتاحة مساحة منظمة للأفراد لتقديم الأفكار والمقترحات والمشاركة في المبادرات التطوعية."
  data-en="THAWARTY is an initiative designed to develop civic participation and provide an organized space for people to submit ideas, proposals and participate in volunteer initiatives.">
 ثورتي مبادرة تهدف إلى تطوير المشاركة المجتمعية، وإتاحة مساحة منظمة للأفراد لتقديم الأفكار والمقترحات والمشاركة في المبادرات التطوعية.
  </p>
+
  <div class="cards">
   <div class="card">
    <div class="symbol">🌍</div>
@@ -165,6 +200,7 @@ footer a {color:var(--gold)}
 إتاحة الفرصة للمواطنين للمشاركة في مناقشة القضايا والمقترحات العامة.
    </p>
   </div>
+
   <div class="card">
    <div class="symbol">🤝</div>
    <h3 data-ar="العمل التطوعي" data-en="Volunteering">العمل التطوعي</h3>
@@ -173,6 +209,7 @@ footer a {color:var(--gold)}
 بناء شبكة من المتطوعين وأصحاب الخبرات لتنفيذ المبادرات.
    </p>
   </div>
+
   <div class="card">
    <div class="symbol">💡</div>
    <h3 data-ar="الأفكار والابتكار" data-en="Ideas and Innovation">الأفكار والابتكار</h3>
@@ -186,11 +223,13 @@ footer a {color:var(--gold)}
 
 <section class="dark" id="projects">
  <h2 data-ar="مشروعات ثورتي" data-en="THAWARTY Projects">مشروعات ثورتي</h2>
+
  <p class="subtitle"
  data-ar="نعمل على تطوير مبادرات عملية في مجالات التنمية والمشاركة المجتمعية."
  data-en="We are developing practical initiatives in development and civic participation.">
 نعمل على تطوير مبادرات عملية في مجالات التنمية والمشاركة المجتمعية.
  </p>
+
  <div class="cards">
   <div class="card">
    <div class="symbol">📱</div>
@@ -200,6 +239,7 @@ footer a {color:var(--gold)}
 تطوير منصة رقمية للمقترحات والمشاركة المجتمعية.
    </p>
   </div>
+
   <div class="card">
    <div class="symbol">👥</div>
    <h3>VOLUNTEERS</h3>
@@ -208,6 +248,7 @@ footer a {color:var(--gold)}
 تكوين مجتمع من المتطوعين والخبراء لدعم المبادرات.
    </p>
   </div>
+
   <div class="card">
    <div class="symbol">🌱</div>
    <h3>COMMUNITY DEVELOPMENT</h3>
@@ -219,83 +260,210 @@ footer a {color:var(--gold)}
  </div>
 </section>
 
+<!-- EPISODES SECTION -->
+
+<section class="episodes" id="episodes">
+
+ <h2 data-ar="حلقات ثورتي | THAWARTY SERIES"
+ data-en="THAWARTY Episodes">حلقات ثورتي | THAWARTY SERIES</h2>
+
+ <p class="subtitle"
+ data-ar="ثلاث حلقات. قصة لم تُروَ من قبل. مشروع إعلامي دولي."
+ data-en="Three Episodes. One Untold Story. An International Media First.">
+ثلاث حلقات. قصة لم تُروَ من قبل. مشروع إعلامي دولي.
+ </p>
+
+ <div class="cards">
+
+  <div class="card episode-card">
+   <div class="symbol">🎬</div>
+   <div class="episode-number">EPISODE ONE</div>
+
+   <h3>S.A.D. CLUB</h3>
+
+   <p data-ar="الحلقة الأولى: بداية القصة ونادي الأطباء الرياضي الفني."
+   data-en="Episode One: S.A.D. CLUB — The Beginning of the Story.">
+الحلقة الأولى: بداية القصة ونادي الأطباء الرياضي الفني.
+   </p>
+
+   <a class="btn gold"
+   href="episode-one.html"
+   target="_blank" rel="noopener"
+   data-ar="شاهد الحلقة الأولى"
+   data-en="Watch Episode One">
+شاهد الحلقة الأولى
+   </a>
+  </div>
+
+  <div class="card episode-card">
+   <div class="symbol">🎬</div>
+   <div class="episode-number">EPISODE TWO</div>
+
+   <h3>THE HUMAN BARRIER</h3>
+
+   <p data-ar="الحلقة الثانية من السلسلة الدولية."
+   data-en="Episode Two of the international series.">
+الحلقة الثانية من السلسلة الدولية.
+   </p>
+
+   <p class="small">Coming Soon</p>
+  </div>
+
+  <div class="card episode-card">
+   <div class="symbol">🎬</div>
+   <div class="episode-number">EPISODE THREE</div>
+
+   <h3>THE SHADOW COUNCIL</h3>
+
+   <p data-ar="الحلقة الثالثة من السلسلة الدولية."
+   data-en="Episode Three of the international series.">
+الحلقة الثالثة من السلسلة الدولية.
+   </p>
+
+   <p class="small">Coming Soon</p>
+  </div>
+
+ </div>
+
+ <p class="small"
+ data-ar="تابع حساب ثورتي على منصة X لمعرفة أخبار الحلقات الجديدة."
+ data-en="Follow THAWARTY on X for updates about new episodes.">
+تابع حساب ثورتي على منصة X لمعرفة أخبار الحلقات الجديدة.
+ </p>
+
+ <a class="btn xbtn" href="https://x.com/THAWARTY"
+ target="_blank" rel="noopener">THAWARTY on X</a>
+
+</section>
+
 <section class="volunteer" id="volunteer">
- <h2 data-ar="كن جزءاً من ثورتي" data-en="Be Part of THAWARTY">كن جزءاً من ثورتي</h2>
+
+ <h2 data-ar="كن جزءاً من ثورتي"
+ data-en="Be Part of THAWARTY">كن جزءاً من ثورتي</h2>
+
  <p class="subtitle"
  data-ar="نرحب بالمتطوعين وأصحاب الخبرات والمبدعين الراغبين في المشاركة في تطوير المشروع."
  data-en="We welcome volunteers, professionals and creative people who wish to contribute to the project.">
 نرحب بالمتطوعين وأصحاب الخبرات والمبدعين الراغبين في المشاركة في تطوير المشروع.
  </p>
- <a class="btn" target="_blank" rel="noopener"
+
+ <a class="btn"
+ target="_blank" rel="noopener"
  href="https://form.jotform.com/263236890834061"
- data-ar="سجل كمتطوع الآن" data-en="Register as a Volunteer">
+ data-ar="سجل كمتطوع الآن"
+ data-en="Register as a Volunteer">
 سجل كمتطوع الآن
  </a>
+
  <p class="small"
  data-ar="التسجيل من خلال استمارة المتطوعين الرسمية."
  data-en="Registration is through our official volunteer form.">
 التسجيل من خلال استمارة المتطوعين الرسمية.
  </p>
+
 </section>
 
 <section id="contact" class="contact">
- <h2 data-ar="تواصل مع فريق ثورتي" data-en="Contact THAWARTY">تواصل مع فريق ثورتي</h2>
+
+ <h2 data-ar="تواصل مع فريق ثورتي"
+ data-en="Contact THAWARTY">تواصل مع فريق ثورتي</h2>
+
  <p data-ar="للتعاون والشراكات الإعلامية والمؤسسية والاستفسارات."
  data-en="For cooperation, media and institutional partnerships, and inquiries.">
 للتعاون والشراكات الإعلامية والمؤسسية والاستفسارات.
  </p>
 
- <a class="btn" href="mailto:Joudyjadysweety26@gmail.com">
-  Email THAWARTY
+ <a class="btn"
+ href="mailto:Joudyjadysweety26@gmail.com">
+ Email THAWARTY
  </a>
 
  <a class="btn whatsapp"
  href="https://wa.me/201063271781"
  target="_blank" rel="noopener">
-  WhatsApp THAWARTY
+ WhatsApp THAWARTY
+ </a>
+
+ <a class="btn xbtn"
+ href="https://x.com/THAWARTY"
+ target="_blank" rel="noopener">
+ THAWARTY on X
  </a>
 
  <p class="contact-info">
-  Email: Joudyjadysweety26@gmail.com
+ Email: Joudyjadysweety26@gmail.com
  </p>
+
  <p class="contact-info">
-  WhatsApp: +20 106 327 1781
+ WhatsApp: +20 106 327 1781
+ </p>
+
+ <p class="contact-info">
+ X: @THAWARTY
  </p>
 
  <div class="links">
+
   <a href="https://github.com/joudyjadysweety26-dev/thawraty"
-     target="_blank" rel="noopener">GitHub</a>
+  target="_blank" rel="noopener">GitHub</a>
+
   <a href="https://form.jotform.com/263236890834061"
-     target="_blank" rel="noopener">Volunteer Form</a>
+  target="_blank" rel="noopener">Volunteer Form</a>
+
+  <a href="https://x.com/THAWARTY"
+  target="_blank" rel="noopener">X / Twitter</a>
+
   <a href="#" onclick="shareSite(event)">Share Website</a>
+
  </div>
 </section>
 
 </main>
 
 <footer>
+
  <div class="logo">THAWARTY <span>ثورتي</span></div>
+
  <p data-ar="المشاركة تصنع المستقبل"
- data-en="Participation Builds the Future">المشاركة تصنع المستقبل</p>
+ data-en="Participation Builds the Future">
+المشاركة تصنع المستقبل
+ </p>
 
  <p>
   <a href="https://wa.me/201063271781"
-     target="_blank" rel="noopener">
-    WhatsApp: +20 106 327 1781
+  target="_blank" rel="noopener">
+  WhatsApp: +20 106 327 1781
+  </a>
+ </p>
+
+ <p>
+  <a href="mailto:Joudyjadysweety26@gmail.com">
+  Joudyjadysweety26@gmail.com
+  </a>
+ </p>
+
+ <p>
+  <a href="https://x.com/THAWARTY"
+  target="_blank" rel="noopener">
+  Follow THAWARTY on X
   </a>
  </p>
 
  <p class="small">© 2026 THAWARTY. All Rights Reserved.</p>
  <p class="small">Founder: Dr. Alaa El-Din Sabry</p>
+
 </footer>
 
 <script>
 let currentLanguage="ar";
 
-function toggleLanguage() {
+function toggleLanguage(){
+
  currentLanguage=currentLanguage==="ar"?"en":"ar";
+
  document.documentElement.lang=currentLanguage;
- document.documentElement.dir=currentLanguage==="ar"?"rtl":"ltr";
+ document.documentElement.dir=
+ currentLanguage==="ar"?"rtl":"ltr";
 
  document.querySelectorAll("[data-ar]").forEach(el=>{
   el.textContent=el.getAttribute("data-"+currentLanguage);
@@ -305,16 +473,25 @@ function toggleLanguage() {
  currentLanguage==="ar"?"English":"العربية";
 }
 
-function shareSite(event) {
+function shareSite(event){
+
  event.preventDefault();
- if(navigator.share) {
+
+ if(navigator.share){
+
   navigator.share({
    title:"THAWARTY | ثورتي",
    text:"Discover THAWARTY",
    url:window.location.href
   }).catch(()=>{});
- } else {
-  window.prompt("Copy website address:",window.location.href);
+
+ }else{
+
+  window.prompt(
+   "Copy website address:",
+   window.location.href
+  );
+
  }
 }
 </script>
